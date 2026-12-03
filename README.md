@@ -22,10 +22,23 @@ CSE @ BRAC University. Half my time goes to code, the other half to wires and mo
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=MahimaMouroshi&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MahimaMouroshi&layout=compact&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=MahimaMouroshi&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=MahimaMouroshi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=5B21B6&icon_color=7C3AED&text_color=1F2328" />
+    <img height="165" src="https://github-readme-stats.shion.dev/api?username=MahimaMouroshi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=5B21B6&icon_color=7C3AED&text_color=1F2328" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=MahimaMouroshi&layout=compact&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=MahimaMouroshi&layout=compact&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=5B21B6&text_color=1F2328" />
+    <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MahimaMouroshi&layout=compact&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=5B21B6&text_color=1F2328" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MahimaMouroshi&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=MahimaMouroshi&theme=tokyonight&hide_border=true&background=0d1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=MahimaMouroshi&hide_border=true&background=ffffff&ring=7C3AED&fire=5B21B6&currStreakLabel=5B21B6&sideNums=5B21B6&sideLabels=1F2328&dates=57606A&currStreakNum=1F2328&stroke=D0D7DE" />
+    <img src="https://streak-stats.demolab.com/?user=MahimaMouroshi&hide_border=true&background=ffffff&ring=7C3AED&fire=5B21B6&currStreakLabel=5B21B6&sideNums=5B21B6&sideLabels=1F2328&dates=57606A&currStreakNum=1F2328&stroke=D0D7DE" />
+  </picture>
 </p>
+
